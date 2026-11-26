@@ -3,13 +3,15 @@
   "id": "kaputa",
   "type": "family",
   "designer": [
-    "Mooniak"
+    "Niranjan Meegammana",
+    "Thusitha Randunge"
   ],
   "scripts": [
     "Sinh"
   ],
   "description": "A revival of one of the most widely used Sinhala Unicode fonts, revived from legacy ASCII encoding and updated to comply with current standards.",
   "license": "OFL-1.1",
+  "tier": "free",
   "channels": [
     "release",
     "dev",
